@@ -112,7 +112,7 @@ Admin lockout protection in place before any Conditional Access policy exists, a
 ## Security considerations
 - **Lab-only compromise:** Authenticator on a personal phone (including the device-bound passkey) was used because no FIDO2 security key was available. In production, use two hardware security keys stored in separate secure locations, and don't rely on a personal device, which can be lost, broken or leave with an employee.
 - Emergency accounts are unlicensed (no mailbox to phish) and unused for daily work. Any sign-in by them should raise an alert; alerting is not configured in this lab.
-- Emergency accounts will be excluded from lockout-prone Conditional Access policies in later labs, but not from MFA.
+- Emergency accounts are excluded from Conditional Access policies so a faulty policy can't lock out the last way into the tenant. They are still protected by Microsoft's mandatory MFA for admin portals and by a registered Authenticator method. In production they should use hardware passkeys and have sign-in alerts.
 - Passwords and Tenant IDs are not published.
 
 ## Knowledge checks

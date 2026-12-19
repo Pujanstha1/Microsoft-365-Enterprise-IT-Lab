@@ -15,6 +15,8 @@ Microsoft Intune manages devices the way Entra ID manages identities. This lab p
 
 Southern Cross is issuing its first company laptop. The IT manager wants it managed from the employee's first sign-in.
 
+![alt text](<screenshots/IT Admin to Ready Laptop Workflow.png>)
+
 ## Objectives
 
 - Distinguish `Entra registered`, `Entra joined` and `hybrid joined` devices
@@ -53,7 +55,7 @@ Three terms are constantly mixed up:
 - **Entra joined:** a *company* device whose sign-in is an Entra account. This is what this lab uses.
 - **Hybrid joined:** a company device joined to both on-premises Active Directory and Entra (covered later).
 
-**MDM** (mobile device management) lets Intune push settings and apps to the device. <br>**Automatic enrolment** enrols a device into Intune the moment it joins Entra, but only for users inside the **MDM user scope**. <br>If the scope is `**None**`, the device joins Entra and Intune never sees it. <br>That is the classic Intune fault, and ticket `#SCS-012` in `Task 11.5` recreates it.
+**MDM** (mobile device management) lets Intune push settings and apps to the device. <br>**Automatic enrolment** enrols a device into Intune the moment it joins Entra, but only for users inside the **MDM user scope**. <br>If the scope is **None** , the device joins Entra and Intune never sees it. <br>That is the classic Intune fault, and ticket `#SCS-012` in `Task 11.5` recreates it.
 
 The E5 trial includes Intune Plan 1, so licensing is already fine.
 

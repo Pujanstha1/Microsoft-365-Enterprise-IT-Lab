@@ -221,11 +221,11 @@ Marcus reports: "Microsoft 365 might block me soon. IT says my laptop isn't comp
 
 | Field | Entry |
 |---|---|
-| Incident | Marcus reports Microsoft 365 might block him because IT says his laptop is non-compliant and he has changed nothing. Simulated; the non-compliance was induced deliberately |
-| Investigation | 1) Intune: `SCS-WIN-001` **Not compliant**. 2) Device compliance: `INT-SCS-Win-Compliance-TEST-OSMin` **Not compliant**; Default Device Compliance Policy and `INT-SCS-Win-Compliance-Baseline` Compliant. 3) Policy setting: Minimum OS version required **10.0.30000.0**; the device build is **10.0.26300.9974** (from the Lab 13 Company Portal device report. 4) Graph: `IsCompliant False`. 5) Sign-in log : `CA-SCS-Require-Compliant-Device` **Report-only: Failure** |
-| Root cause | A compliance policy requiring a minimum OS version higher than the device's build made the device Not compliant |
+| Incident | Marcus reports Microsoft 365 might block him because IT says his laptop is non-compliant and he has changed nothing. Simulated; the non-compliance was induced deliberately. |
+| Investigation | 1. Intune: `SCS-WIN-001` **Not compliant**.<br>2. Device compliance: `INT-SCS-Win-Compliance-TEST-OSMin` **Not compliant**; Default Device Compliance Policy and `INT-SCS-Win-Compliance-Baseline` Compliant.<br>3. Policy setting: Minimum OS version required **10.0.30000.0**; device build is **10.0.26300.9974** (from the Lab 13 Company Portal device report).<br>4. Graph: `IsCompliant False`.<br>5. Sign-in log: `CA-SCS-Require-Compliant-Device` **Report-only: Failure**. |
+| Root cause | A compliance policy requiring a minimum OS version higher than the device's build made the device Not compliant. |
 | Resolution | Removed `SG-SCS-Devices-Windows` from the test policy's assignments (policy kept, not deleted), synced the PC and Intune. |
-| Verification | Intune showed `SCS-WIN-001` Compliant . `IsCompliant` after rollback and the post-rollback sign-in |
+| Verification | Intune showed `SCS-WIN-001` Compliant. `IsCompliant` after rollback and the post-rollback sign-in. |
 | Status | Resolved |
 
 ### Knowledge check

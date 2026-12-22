@@ -105,7 +105,7 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 ![Add shared mailbox](screenshots/17.2-add-shared-mailbox-hr.png)
 *Add a shared mailbox, display name HR, `hr@`.*
 
-<img src="screenshots/17.2-hr-delegation-before-0.png" alt="Delegation empty" width="500">
+<img src="screenshots/17.2-hr-delegation-before-0.png" alt="Delegation empty" width="1000">
 
 <img src="screenshots/17.2-hr-delegation-after-2-2.png" alt="Delegation counts" width="500">
 
@@ -119,7 +119,9 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 *Entra shows **Account enabled** unticked; Microsoft 365 Active users shows HR as "Sign-in blocked". These show the blocked status, not an attempted sign-in.*
 
 <img src="screenshots/17.2-gmail-test-mail-to-hr.png" alt="Gmail Test Mail" width="500">
+
 *"Test mail" sent from the outside Gmail account to `hr@` (address masked by Gmail).*
+<br>
 
 ![Olivia adds shared account](screenshots/17.2-olivia-add-shared-account.png)
 ![Olivia account added](screenshots/17.2-olivia-shared-account-added.png)
@@ -129,14 +131,14 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 ![Olivia reply from HR](screenshots/17.2-olivia-reply-from-hr.png)
 ![Gmail reply received](screenshots/17.2-gmail-reply-from-hr.png)
 ![HR Sent Items](screenshots/17.2-hr-sent-items-reply.png)
-*Olivia's reply draft has **From: `hr@`** (draft saved 20:43). Gmail receives the reply from "HR".*
+*Olivia's reply draft has **From: `hr@`**. Gmail receives the reply from "HR".*
 
 ![Sarah account added](screenshots/17.2-sarah-shared-account-added.png)
 ![Sarah HR inbox](screenshots/17.2-sarah-hr-inbox-test-mail.png)
 *Sarah also opens the HR mailbox and sees the same message.*
 
 ![Rohan denied](screenshots/17.2-rohan-hr-access-denied.png)
-*Rohan gets "Something went wrong", `BootResult: accessDenied` and `AccessDeniedException` (UTC 2026-12-21 10:15 = 21:15 Melbourne). Client, session and request IDs redacted.*
+*Rohan gets "Something went wrong", `BootResult: accessDenied` and `AccessDeniedException`. Client, session and request IDs redacted.*
 
 | Test | Result |
 |---|---|
@@ -183,7 +185,7 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 
 ![Rohan blocked](screenshots/17.3-rohan-no-permission-error.png)
 ![Rohan NDR](screenshots/17.3-rohan-ndr-sender-not-allowed.png)
-*Rohan's compose shows "You don't have permission to send to `all-staff@`". A later test ("Test Message", 22/12/2026 9:58 AM) produced an "Undeliverable" report: "Sender not allowed".*
+*Rohan's compose shows "You don't have permission to send to `all-staff@`". A later test produced an "Undeliverable" report: "Sender not allowed".*
 
 <img src="screenshots/17.3-gmail-compose-outsider.png" alt="Outsider compose" width="500">
 

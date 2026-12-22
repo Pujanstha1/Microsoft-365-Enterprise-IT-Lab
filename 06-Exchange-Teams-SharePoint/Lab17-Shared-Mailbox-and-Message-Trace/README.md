@@ -105,8 +105,10 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 ![Add shared mailbox](screenshots/17.2-add-shared-mailbox-hr.png)
 *Add a shared mailbox, display name HR, `hr@`.*
 
-![Delegation empty](screenshots/17.2-hr-delegation-before-0.png)
-![Delegation counts](screenshots/17.2-hr-delegation-after-2-2.png)
+<img src="screenshots/17.2-hr-delegation-before-0.png" alt="Delegation empty" width="500">
+
+<img src="screenshots/17.2-hr-delegation-after-2-2.png" alt="Delegation counts" width="500">
+
 *Delegation before (Send as 0, Full Access 0) and after (Send as 2, Full Access 2).*
 
 ![Manage sent items](screenshots/17.2-hr-manage-sent-items.png)
@@ -116,7 +118,7 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 ![Sign-in blocked](screenshots/17.2-m365-hr-sign-in-blocked.png)
 *Entra shows **Account enabled** unticked; Microsoft 365 Active users shows HR as "Sign-in blocked". These show the blocked status, not an attempted sign-in.*
 
-![Gmail test mail](screenshots/17.2-gmail-test-mail-to-hr.png)
+<img src="screenshots/17.2-gmail-test-mail-to-hr.png" alt="Gmail Test Mail" width="500">
 *"Test mail" sent from the outside Gmail account to `hr@` (address masked by Gmail).*
 
 ![Olivia adds shared account](screenshots/17.2-olivia-add-shared-account.png)
@@ -183,8 +185,10 @@ A `user mailbox` belongs to one person with their own sign-in. <br>A `shared mai
 ![Rohan NDR](screenshots/17.3-rohan-ndr-sender-not-allowed.png)
 *Rohan's compose shows "You don't have permission to send to `all-staff@`". A later test ("Test Message", 22/12/2026 9:58 AM) produced an "Undeliverable" report: "Sender not allowed".*
 
-![Outsider compose](screenshots/17.3-gmail-compose-outsider.png)
-![Outsider NDR](screenshots/17.3-gmail-ndr-sender-not-allowed.png)
+<img src="screenshots/17.3-gmail-compose-outsider.png" alt="Outsider compose" width="500">
+
+<img src="screenshots/17.3-gmail-ndr-sender-not-allowed.png" alt="Outsider NDR" width="500">
+
 *The outside sender writes to `all-staff@` and receives an NDR from `postmaster@<tenant>`*
 
 | Sender | Result | 
